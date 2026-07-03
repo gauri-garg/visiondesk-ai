@@ -1,0 +1,6 @@
+.env
+__pycache__/
+*.pt
+knowledge/chroma_db/
+data/
+*.mp4
